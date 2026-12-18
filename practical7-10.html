@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fresh Table product listing and contact form by Aryan Sharma">
+    <meta name="keywords" content="HTML, Forms, Tables, Fresh Table, Aryan Sharma">
+    <meta name="author" content="Aryan Sharma">
+    <title>Fresh Table | Aryan Sharma - 2610998526</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://w3.org viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 750px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        h1, h2 {
+            color: #214e3a;
+        }
+        .task-desc {
+            background-color: #f4f7f5;
+            padding: 15px;
+            border-left: 4px solid #214e3a;
+            margin-bottom: 25px;
+        }
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 4px;
+            margin-bottom: 30px;
+        }
+        caption {
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #555;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #e8f0ec;
+            color: #214e3a;
+        }
+        td.price, th.price {
+            text-align: right;
+        }
+        td.status, th.status {
+            text-align: center;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+        fieldset {
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 10px 15px;
+            margin-bottom: 15px;
+        }
+        legend {
+            font-weight: bold;
+            padding: 0 5px;
+        }
+        .inline-label {
+            font-weight: normal;
+            display: block;
+            margin: 5px 0;
+        }
+        button {
+            background-color: #214e3a;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 15px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #183a2b;
+        }
+        footer {
+            margin-top: 40px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="task-desc">
+        <strong>Practical 7-10:</strong> Design a contact form that includes a variety of input elements such as text fields, radio buttons, checkboxes, dropdown selections, and a text area. Construct a product listing section using an HTML table, incorporating borders, cell spacing, and alignment features for proper layout. Enhance the webpage with a favicon and appropriate meta tags to improve SEO and user experience.
+    </div>
+
+    <h1>Fresh Table</h1>
+    <p>Browse our products or send us a message.</p>
+
+    <h2>Product List</h2>
+    <table>
+        <caption>Featured products and prices</caption>
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Category</th>
+                <th class="price">Price</th>
+                <th class="status">Availability</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Everyday Backpack</td>
+                <td>Accessories</td>
+                <td class="price">$49.00</td>
+                <td class="status">In stock</td>
+            </tr>
+            <tr>
+                <td>Water Bottle</td>
+                <td>Travel</td>
+                <td class="price">$24.00</td>
+                <td class="status">In stock</td>
+            </tr>
+            <tr>
+                <td>Desk Lamp</td>
+                <td>Home</td>
+                <td class="price">$36.00</td>
+                <td class="status">Limited</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Contact Us</h2>
+    <form action="#" method="post">
+        <div class="form-group">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <fieldset>
+            <legend>What is your message about?</legend>
+            <label class="inline-label"><input type="radio" name="topic" value="product"> Product question</label>
+            <label class="inline-label"><input type="radio" name="topic" value="order"> Order help</label>
+            <label class="inline-label"><input type="radio" name="topic" value="other"> Other</label>
+        </fieldset>
+
+        <div class="form-group">
+            <label for="product">Select a product:</label>
+            <select id="product" name="product">
+                <option value="">Choose one</option>
+                <option value="backpack">Everyday Backpack</option>
+                <option value="bottle">Water Bottle</option>
+                <option value="lamp">Desk Lamp</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label class="inline-label">
+                <input type="checkbox" name="updates" value="yes"> I'd like to receive product updates
+            </label>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <footer>
+        <p>&copy; 2026 Aryan Sharma (2610998526) | Fresh Table</p>
+        <p><a href="index.html">&larr; Back to Home</a></p>
+    </footer>
+
+</body>
+</html>
