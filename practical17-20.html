@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Navigation Bar | Aryan Sharma - 2610998526</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        .task-header {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 15px 20px;
+            background-color: #eef3f7;
+            border-left: 4px solid #222;
+            font-size: 15px;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #222;
+            color: #fff;
+            padding: 15px 30px;
+        }
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 15px;
+        }
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+        .hero {
+            max-width: 800px;
+            min-width: 280px;
+            margin: 60px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            color: #111;
+        }
+        .hero p {
+            color: #555;
+            font-size: 16px;
+        }
+        footer {
+            max-width: 800px;
+            margin: 80px auto 30px;
+            padding: 15px 20px 0;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        /* Media query for mobile devices */
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                gap: 12px;
+                padding: 15px;
+            }
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="task-header">
+        <strong>Practical 17-20:</strong> Design a responsive navigation bar using Flexbox properties such as justify-content and align-items. Implement media queries to ensure the layout adapts correctly on different screen sizes like mobile and desktop. Apply responsive design techniques using properties like min-width, max-width, and include the viewport meta tag for mobile optimization.
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">My Website</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="hero" id="home">
+        <h1>Welcome to My Website</h1>
+        <p>This webpage demonstrates a responsive navigation bar using CSS Flexbox.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Aryan Sharma (2610998526) | Responsive Flexbox Layout</p>
+        <p><a href="index.html">&larr; Back to Home</a></p>
+    </footer>
+
+</body>
+</html>
